@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "../../../public/images/Copilot_20260307_132419.png"
+import logo from "../../assets/images/Copilot_20260307_132419.png"
 export default function Navbar() {
   return (
     <nav className="bg-blue-600 text-white px-4 py-0 flex justify-between items-center sticky top-0 z-50">
@@ -15,7 +15,7 @@ export default function Navbar() {
 
       <div className="space-x-6 hidden md:flex">
         <Link to="/" className="hover:text-gray-200">Home</Link>
-        <Link to="/properties/1" className="hover:text-gray-200">Properties</Link>
+        <Link to="/properties" className="hover:text-gray-200">Properties</Link>
         <Link to="/about" className="hover:text-gray-200">About</Link>
       </div>
 

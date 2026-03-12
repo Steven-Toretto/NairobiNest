@@ -1,17 +1,17 @@
 import { Link } from "react-router-dom";
-import buy from "../../../public/images/buy.jpg";
-import rent from "../../../public/images/rent.jpg";
+import buy from "../../assets/images/buy.jpg";
+import rent from "../../assets/images/rent.jpg";
 
 export default function PropType() {
   return (
     <div className=" w-full mt-20 py-20 px-4 bg-gray-100">
-      <h2 className="text-center text-medium text-gray-600 mb-10">
+      <h2 className="text-center text-medium text-gray-600 tracking-[0.4em] mb-10">
         WHAT ARE YOU LOOKING FOR?
       </h2>
       <div className="flex flex-col md:flex-row">
         {/* buy */}
         <Link
-          to="/buy"
+          to="/properties/"
           className="relative group flex-1 h-[350px] flex items-center justify-center"
         >
           <img
@@ -25,7 +25,7 @@ export default function PropType() {
 
         {/* rent */}
         <Link
-          to="/rent"
+          to="/properties/"
           className="relative group flex-1 h-[350px] flex items-center justify-center"
         >
           <img

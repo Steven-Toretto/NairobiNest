@@ -6,6 +6,7 @@ import PropRent from "../assets/components/PropRent";
 import Contact from "../assets/components/Contact";
 import Footer from "../assets/components/Footer";
 
+
 export default function Home() {
   return (
     <div>
